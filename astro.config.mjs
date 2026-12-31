@@ -4,8 +4,7 @@ import starlightLinksValidator from "starlight-links-validator";
 import starlightLlmsTxt from "starlight-llms-txt";
 
 export default defineConfig({
-  // Placeholder: change this to the real address before publishing.
-  site: "http://localhost:4321",
+  site: "https://manual.tutors.dev",
   integrations: [
     starlight({
       title: "Tutors Reference Manual",

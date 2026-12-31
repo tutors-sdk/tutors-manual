@@ -14,4 +14,4 @@ npm run preview   # the built site, including search
 - Tutors code block syntax: `src/plugins/tutors-marks.mjs`
 - "Experimental" notice: `src/components/Experimental.astro`
 
-Before publishing, set `site` in `astro.config.mjs` to the real address.
+Published at <https://manual.tutors.dev>. If the address changes, update `site` in `astro.config.mjs`.
