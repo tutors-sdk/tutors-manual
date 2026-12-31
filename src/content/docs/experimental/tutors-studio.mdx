@@ -1,0 +1,51 @@
+---
+title: Tutors Studio
+description: An experimental desktop app for building and publishing Tutors courses.
+---
+
+import Experimental from "../../../components/Experimental.astro";
+
+<Experimental name="Tutors Studio" version="1.0.1" checked="31 December 2026" />
+
+Tutors Studio is a free desktop app for building Tutors courses. It works on an ordinary course folder, so you can move between Studio and any other way of working.
+
+## What it does
+
+| Task | In Studio |
+| ---- | --------- |
+| **Start a course** | From a template or an existing Tutors module, or by importing your own files or a Moodle backup |
+| **Add material** | Drop files on a week, and Studio puts them in the right folders |
+| **Write** | Pages, lab steps, slides and quizzes, without needing markdown |
+| **Preview** | See the course in Tutors on your own computer |
+| **Check** | List what students won't see, and fix the safe problems together |
+| **Publish** | Send the course to Netlify, without GitHub or a terminal |
+
+Studio shows you each change before making it, and you can undo any of them. The exception is dropping files on a week, which happens straight away but can also be undone.
+
+## Install
+
+| Computer | Download |
+| -------- | -------- |
+| Mac (macOS 11 or later) | [Tutors-Studio-macOS.dmg](https://github.com/tutors-sdk/tutors-studio/releases/latest/download/Tutors-Studio-macOS.dmg) |
+| Windows 10 or 11 | [Tutors-Studio-Windows-setup.exe](https://github.com/tutors-sdk/tutors-studio/releases/latest/download/Tutors-Studio-Windows-setup.exe) |
+| Ubuntu, Debian or Mint | [Tutors-Studio-Linux.deb](https://github.com/tutors-sdk/tutors-studio/releases/latest/download/Tutors-Studio-Linux.deb) |
+| Other Linux | [Tutors-Studio-Linux.AppImage](https://github.com/tutors-sdk/tutors-studio/releases/latest/download/Tutors-Studio-Linux.AppImage) |
+
+The installers aren't signed yet, so your computer will ask you to confirm the first time you open Studio. The [install guide](https://github.com/tutors-sdk/tutors-studio/blob/main/docs/install.md) shows what to press.
+
+## Open a course you already have
+
+1. Choose **Load a course**.
+2. Choose the course folder. Studio doesn't change anything when it opens it.
+
+A course made with the [Create wizard](https://tutors.dev/create) opens in the same way.
+
+## Current limits
+
+- **It may be behind Tutors.** This version contains Tutors 17.1, so its preview may not show features added in Tutors 18, such as [line numbers in code blocks](/writing/code-blocks/).
+- **Publishing needs a Netlify account.** For other hosts, turn on **Advanced mode** and use **Save as a website** or **Hand off to GitHub**.
+- **Some files need converting.** Tutors doesn't publish Word, PowerPoint or Keynote files as they are. Export slides to PDF. Zip anything students should download.
+
+## More help
+
+Studio has its own [guides](https://github.com/tutors-sdk/tutors-studio/blob/main/docs/guides/README.md) and [answers to common problems](https://github.com/tutors-sdk/tutors-studio/blob/main/docs/guides/troubleshooting.md). To report a problem, [open an issue](https://github.com/tutors-sdk/tutors-studio/issues/new).

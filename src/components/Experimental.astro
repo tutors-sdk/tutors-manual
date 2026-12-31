@@ -1,0 +1,18 @@
+---
+import { Aside } from "@astrojs/starlight/components";
+
+interface Props {
+  /** The product, e.g. "Tutors Studio". */
+  name: string;
+  /** The version the page describes. */
+  version: string;
+  /** When the page was last checked against that version. */
+  checked: string;
+}
+const { name, version, checked } = Astro.props;
+---
+
+<Aside type="caution" title="Experimental">
+  {name} is an optional, experimental way to work. Everything else in this manual works without it, and details here may
+  change. This page describes version {version}, last checked on {checked}.
+</Aside>

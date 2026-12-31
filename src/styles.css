@@ -1,0 +1,4 @@
+/* Property and field names stay on one line in reference tables. */
+.sl-markdown-content td:first-child code {
+  white-space: nowrap;
+}
