@@ -7,22 +7,17 @@ Netlify hosts your course files, and students read the course at tutors.dev. A f
 
 | Route | Good for | To update the course |
 | --- | --- | --- |
-| [Drag and drop](#drag-and-drop) | Getting started without GitHub | Build and drag again |
+| [Drag and drop](#drag-and-drop) | Getting started without GitHub | Drag the folder again |
 | [From GitHub](#from-github) | Courses you change often | Push to GitHub |
 
 ## Drag and drop
 
-1. In a terminal, open your course folder and run:
-
-   ```bash
-   npx tutors build
-   ```
-
+1. Check that the course folder contains `netlify.toml`. The [Create wizard](https://tutors.dev/create) adds one; otherwise copy the [one below](#from-github).
 2. Sign in to Netlify and open [Netlify Drop](https://app.netlify.com/drop).
-3. Drag the **`json`** folder, not the course folder, onto the page.
-4. Rename the site to something short and memorable in its settings.
+3. Drag the whole course folder, unzipped, onto the page. Netlify builds the course for you.
+4. Change the project's name to something short and memorable in its settings.
 
-To update the course, build again, then drag the new `json` folder onto the same site's **Deploys** page.
+To update the course, drag the folder onto the same project's **Deploys** page. Using Netlify Drop again makes a second site with a different address.
 
 ## From GitHub
 

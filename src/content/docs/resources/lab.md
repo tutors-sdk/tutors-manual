@@ -30,11 +30,9 @@ lab-1-first-page/
 Use two digits, a dot, a short title, then `.md`. In `01.Setup.md`:
 
 - `01` sets the step's position
-- `Setup` is the name in the lab's menu, and the end of the step's web address.
+- `Setup` is the short name, used at the end of the step's web address.
 
-The first line inside each file is the full heading for that step.
-
-The menu doesn't show the numbers. To add them, set [`labStepsAutoNumber`](/configuration/properties/#labstepsautonumber).
+The first line inside each file is the step's title. The lab's menu shows these titles, numbered from 01.
 
 :::caution[Solutions are visible]
 Every `.md` file in the folder becomes a step that students can open. Keep solutions elsewhere until you want to release them.

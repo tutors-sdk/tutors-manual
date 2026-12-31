@@ -30,7 +30,7 @@ llm: 2
 | [`ignore`](#ignore-and-ignorepin) | list of folders | none | Hides topics |
 | [`ignorepin`](#ignore-and-ignorepin) | number | none | PIN that reveals hidden topics |
 | [`hideVideos`](#hidevideos) | `true` | off | Hides every video |
-| [`labStepsAutoNumber`](#labstepsautonumber) | `true` | off | Numbers lab steps |
+| [`labStepsAutoNumber`](#labstepsautonumber) | `true` | off | Adds short names to lab step links |
 | [`defaultPdfReader`](#pdf-display) | `adobe`, `mozilla` | `adobe` | PDF viewer for talks |
 | [`pdfOrientation`](#pdf-display) | `landscape`, `portrait` | `landscape` | Page shape in the Adobe viewer |
 | [`whiteboard`](#whiteboard) | `1` | off | Shared whiteboard |
@@ -176,7 +176,7 @@ hideVideos: true
 
 ### labStepsAutoNumber
 
-Numbers the steps in every lab, starting at 01. The number at the start of each step's file name still sets the order.
+Adds each step's short name, taken from its file name, to the links to the previous and next steps. The lab's menu numbers the steps with or without this setting.
 
 ```yaml
 labStepsAutoNumber: true
